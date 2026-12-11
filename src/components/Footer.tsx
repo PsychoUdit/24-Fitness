@@ -3,53 +3,62 @@ import InstagramIcon from './InstagramIcon.tsx'
 import { siteConfig } from '../config/siteConfig'
 
 const footerLinks = [
-  { href: '#classes', label: 'Classes' },
-  { href: '#pricing', label: 'Pricing' },
+  { href: '#about', label: 'Facility' },
+  { href: '#classes', label: 'Programs' },
   { href: '#schedule', label: 'Schedule' },
+  { href: '#pricing', label: 'Pricing' },
   { href: '#contact', label: 'Contact' },
 ]
 
 export default function Footer() {
   return (
     <footer className="site-footer">
-      <div className="container footer-inner">
-        <a href="#home" className="brand">
-          <span className="brand-24">24</span>
-          <span className="brand-name">{siteConfig.brand.name.toUpperCase()}</span>
-        </a>
-
-        <nav className="footer-links">
-          {footerLinks.map((link) => (
-            <a key={link.href} href={link.href}>
-              {link.label}
+      <div className="container">
+        <div className="footer-top">
+          <div className="footer-brand-col">
+            <a href="#home" className="brand">
+              <span className="brand-24">{siteConfig.brand.wordmarkPrefix}</span>
+              <span className="brand-name">{siteConfig.brand.wordmarkSuffix}</span>
             </a>
-          ))}
-        </nav>
+            <p className="footer-address">{siteConfig.address}</p>
+          </div>
 
-        <div className="social-row">
-          {siteConfig.contact.instagramUrl && (
+          <nav className="footer-links" aria-label="Footer navigation">
+            {footerLinks.map((link) => (
+              <a key={link.href} href={link.href}>
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        </div>
+
+        <div className="footer-bottom-row">
+          <p className="footer-bottom">
+            © {new Date().getFullYear()} {siteConfig.footer.copyrightName} ·{' '}
+            {siteConfig.footer.madeIn}
+          </p>
+
+          <div className="social-row">
             <a
               href={siteConfig.contact.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Instagram"
+              className="social-text-link"
             >
-              <InstagramIcon />
+              <InstagramIcon size={16} />
+              <span>@{siteConfig.contact.instagramHandle}</span>
             </a>
-          )}
-          <a
-            href={`https://wa.me/${siteConfig.contact.whatsappNumber}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="WhatsApp"
-          >
-            <MessageCircle size={18} />
-          </a>
+            <a
+              href={`https://wa.me/${siteConfig.contact.whatsappNumber}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="social-text-link"
+            >
+              <MessageCircle size={16} />
+              <span>WhatsApp Desk</span>
+            </a>
+          </div>
         </div>
-
-        <p className="footer-bottom">
-          © {new Date().getFullYear()} {siteConfig.footer.copyrightName} · {siteConfig.footer.madeIn}
-        </p>
       </div>
     </footer>
   )

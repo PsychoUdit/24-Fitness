@@ -12,25 +12,37 @@ import BackToTop from '../components/BackToTop.tsx'
 import FloatingWhatsApp from '../components/FloatingWhatsApp.tsx'
 import LeadCaptureModal from '../components/LeadCaptureModal.tsx'
 
+export interface TrialModalOptions {
+  className?: string
+  plan?: string
+}
+
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false)
   const [modalClass, setModalClass] = useState('')
+  const [modalPlan, setModalPlan] = useState('')
 
-  const openModal = (className?: string) => {
-    setModalClass(className || '')
+  const openModal = (options?: TrialModalOptions | string) => {
+    if (typeof options === 'string') {
+      setModalClass(options)
+      setModalPlan('')
+    } else {
+      setModalClass(options?.className || '')
+      setModalPlan(options?.plan || '')
+    }
     setModalOpen(true)
   }
 
   return (
     <>
-      <Navbar />
+      <Navbar onOpenModal={() => openModal()} />
       <main>
-        <Hero />
+        <Hero onOpenModal={() => openModal()} />
         <About />
-        <Classes />
-        <Schedule onOpenModal={openModal} />
-        <Pricing />
-        <SocialProof onOpenModal={() => openModal()} />
+        <Classes onOpenModal={(className) => openModal({ className })} />
+        <Schedule onOpenModal={(className) => openModal({ className })} />
+        <Pricing onOpenModal={(plan) => openModal({ plan })} />
+        <SocialProof />
         <Contact />
       </main>
       <Footer />
@@ -40,6 +52,7 @@ export default function Home() {
         isOpen={modalOpen}
         onClose={() => setModalOpen(false)}
         initialClass={modalClass}
+        initialPlan={modalPlan}
       />
     </>
   )

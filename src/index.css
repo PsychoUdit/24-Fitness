@@ -5,46 +5,75 @@
 }
 
 :root {
-  --primary: #ff2e2e;
-  --primary-glow: rgba(255, 46, 46, 0.4);
-  --primary-dark: #cc0000;
-  --accent: #e94560;
+  --font-display: 'Barlow Condensed', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --primary: #e62e2d;
+  --primary-hover: #f23c3b;
+  --primary-subtle: rgba(230, 46, 45, 0.12);
   --wa: #25d366;
-  --dark: #08080d;
-  --surface: #0e0e17;
-  --card: #12121d;
-  --light: #f5f5f7;
-  --text: #d1d1e0;
-  --text-strong: #ffffff;
-  --gray: #8e8e9f;
-  --line: rgba(255, 255, 255, 0.08);
-  --gradient: linear-gradient(135deg, #ff2e2e 0%, #e94560 100%);
+  --wa-hover: #20bd5a;
+
+  --dark: #09090d;
+  --surface: #101017;
+  --card: #14141d;
+  --card-hover: #191924;
+
+  --text-strong: #f6f6f9;
+  --text: #c8c8d6;
+  --gray: #8f8fa3;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.16);
+
+  --radius-sm: 8px;
   --radius: 12px;
-  --radius-lg: 20px;
+  --radius-lg: 16px;
 }
 
 html {
   scroll-behavior: smooth;
   background: var(--dark);
-  color: var(--light);
+  color: var(--text);
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-body);
+  font-size: 16px;
+  letter-spacing: 0.01em;
   color: var(--text);
-  background:
-    radial-gradient(1200px 600px at 50% -100px, rgba(255, 46, 46, 0.08), transparent 60%),
-    var(--dark);
+  background: var(--dark);
   line-height: 1.6;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--text-strong);
+  text-wrap: balance;
+}
+
 a {
   color: inherit;
   text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 ul,
@@ -57,8 +86,12 @@ img {
   display: block;
 }
 
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
 .container {
-  max-width: 1060px;
+  max-width: 1180px;
   margin: 0 auto;
   padding: 0 24px;
   position: relative;
@@ -66,7 +99,7 @@ img {
 }
 
 section {
-  padding: 88px 0;
+  padding: 96px 0;
   position: relative;
   z-index: 2;
   scroll-margin-top: 72px;

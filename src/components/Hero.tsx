@@ -1,130 +1,91 @@
-import { motion, useScroll, useTransform, useInView, animate } from 'framer-motion'
-import { useEffect, useRef } from 'react'
-import { MessageCircle } from 'lucide-react'
-import { siteConfig, type Stat } from '../config/siteConfig'
+import { useState } from 'react'
+import { ArrowRight } from 'lucide-react'
+import InstagramIcon from './InstagramIcon.tsx'
+import { siteConfig } from '../config/siteConfig'
 
-function CountUp({ stat }: { stat: Stat }) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const inView = useInView(ref, { once: true, margin: '-40px' })
-  const { value, decimals = 0, suffix } = stat
-
-  useEffect(() => {
-    if (!inView || !ref.current) return
-    const controls = animate(0, value, {
-      duration: 2,
-      ease: [0.16, 1, 0.3, 1],
-      onUpdate: (v) => {
-        if (ref.current) {
-          ref.current.textContent =
-            v.toLocaleString('en-US', {
-              minimumFractionDigits: decimals,
-              maximumFractionDigits: decimals,
-            }) + suffix
-        }
-      },
-    })
-    return () => controls.stop()
-  }, [inView, value, decimals, suffix])
-
-  return <span ref={ref}>0{suffix}</span>
+interface HeroProps {
+  onOpenModal: () => void
 }
 
-function waLink(message: string) {
-  return `https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(message)}`
-}
-
-export default function Hero() {
-  const sectionRef = useRef<HTMLElement>(null)
-
-  const { scrollYProgress } = useScroll({
-    target: sectionRef,
-    offset: ['start start', 'end start'],
-  })
-
-  const y = useTransform(scrollYProgress, [0, 1], [0, 200])
-  const opacity = useTransform(scrollYProgress, [0, 0.85], [1, 0])
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.85])
-  const rotateX = useTransform(scrollYProgress, [0, 1], [0, -25])
+export default function Hero({ onOpenModal }: HeroProps) {
+  const [imgFailed, setImgFailed] = useState(false)
 
   return (
-    <section ref={sectionRef} id="home" className="hero-section perspective-scene">
-      <div className="hero-overlay" />
-      <div className="bg-grid-3d" />
+    <section id="home" className="hero-section">
+      <div className="hero-media" aria-hidden="true">
+        {!imgFailed && (
+          <img
+            src={siteConfig.hero.image}
+            alt={siteConfig.hero.imageAlt}
+            className="hero-bg-img"
+            referrerPolicy="no-referrer"
+            onError={() => setImgFailed(true)}
+          />
+        )}
+        <div className="hero-scrim" />
+      </div>
 
-      <motion.div
-        className="hero-content gpu-accelerated"
-        style={{ y, opacity, scale, rotateX, transformStyle: 'preserve-3d' }}
-      >
-        <motion.span
-          className="hero-badge"
-          initial={{ opacity: 0, z: -50, rotateX: -30 }}
-          animate={{ opacity: 1, z: 0, rotateX: 0 }}
-          transition={{ duration: 0.8, ease: 'easeOut' }}
-        >
-          <span className="badge-pulse" />
-          <span>{siteConfig.hero.badge}</span>
-        </motion.span>
+      <div className="container hero-inner">
+        <div className="hero-copy">
+          <p className="hero-kicker">
+            <span className="hero-kicker-accent">@{siteConfig.instagramHandle}</span>
+            <span>{siteConfig.hero.kicker}</span>
+          </p>
 
-        <h1 className="hero-title">
-          {siteConfig.hero.headline.map((line, idx) => (
-            <span key={idx} className="hero-line">
-              <motion.span
-                className="hero-line-inner"
-                initial={{ y: '110%', rotateX: -60 }}
-                animate={{ y: '0%', rotateX: 0 }}
-                transition={{ duration: 0.9, delay: 0.25 + idx * 0.14, ease: [0.16, 1, 0.3, 1] }}
-              >
-                {line.highlight ? <span className="highlight">{line.text}</span> : line.text}
-              </motion.span>
-            </span>
-          ))}
-        </h1>
+          <h1 className="hero-title">
+            {siteConfig.hero.headline.map((line, idx) =>
+              line.highlight ? (
+                <span key={idx} className="highlight">
+                  {line.text}
+                </span>
+              ) : (
+                <span key={idx}>{line.text}</span>
+              )
+            )}
+          </h1>
 
-        <motion.p
-          className="hero-desc"
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.75, ease: 'easeOut' }}
-        >
-          {siteConfig.hero.desc}
-        </motion.p>
+          <p className="hero-desc">{siteConfig.hero.desc}</p>
 
-        <motion.div
-          className="hero-actions"
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.9, ease: 'easeOut' }}
-        >
-          <a href="#contact" className="btn btn-primary hover-3d-lift">
-            {siteConfig.trial.ctaLabel}
-          </a>
-          <a
-            href={waLink('Hi 24 Fitness, I have a question about membership.')}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-outline hover-3d-lift"
-          >
-            <MessageCircle size={16} />
-            Message us on WhatsApp
-          </a>
-        </motion.div>
+          <div className="hero-actions">
+            <button type="button" className="btn btn-primary btn-lg" onClick={onOpenModal}>
+              <span>{siteConfig.hero.primaryCta}</span>
+              <ArrowRight size={18} />
+            </button>
 
-        <motion.div
-          className="hero-stats"
-          initial={{ opacity: 0, scale: 0.9, z: -100 }}
-          animate={{ opacity: 1, scale: 1, z: 0 }}
-          transition={{ duration: 1, delay: 1.1, ease: 'easeOut' }}
-        >
-          {siteConfig.hero.stats.map((stat) => (
-            <div key={stat.label} className="stat hover-3d-lift" style={{ transformStyle: 'preserve-3d' }}>
-              <span className="stat-number" style={{ transform: 'translateZ(15px)' }}>
-                <CountUp stat={stat} />
-              </span>
-              <span className="stat-label">{stat.label}</span>
-            </div>
-          ))}
-        </motion.div>
-      </motion.div>
+            <a
+              href={siteConfig.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline btn-lg"
+            >
+              <InstagramIcon size={17} />
+              <span>{siteConfig.hero.secondaryCta}</span>
+            </a>
+          </div>
+
+          {siteConfig.hero.microCopy && (
+            <p className="hero-microcopy">{siteConfig.hero.microCopy}</p>
+          )}
+        </div>
+
+        <div className="hero-stats-strip">
+          {siteConfig.hero.stats.map((stat) => {
+            const formatted = stat.value.toLocaleString('en-US', {
+              minimumFractionDigits: stat.decimals || 0,
+              maximumFractionDigits: stat.decimals || 0,
+            })
+            return (
+              <div key={stat.label} className="stat-cell">
+                <span className="stat-number">
+                  {formatted}
+                  {stat.suffix}
+                </span>
+                <span className="stat-label">{stat.label}</span>
+              </div>
+            )
+          })}
+        </div>
+      </div>
     </section>
   )
 }

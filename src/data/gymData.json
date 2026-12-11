@@ -1,274 +1,297 @@
 {
   "business": {
-    "name": "Fitness",
-    "fullName": "24 Fitness Gym & Health Center",
-    "tagline": "PIPLIYAHANA · INDORE",
+    "name": "24 Fitness",
+    "wordmarkPrefix": "24",
+    "wordmarkSuffix": "FITNESS",
+    "fullName": "24 Fitness Gym",
+    "tagline": "Pipliyahana · Indore",
+    "landmark": "Behind Zodiac Mall, Pipliyahana",
     "phone": "+91 62651 19262",
+    "altPhone": "+91 89049 49849",
     "whatsapp": "916265119262",
     "instagramHandle": "24fitnessgymofficial",
-    "instagramUrl": "https://instagram.com/24fitnessgymofficial",
-    "address": "Sampat Vihar, near Zodiac Mall, Scheme No. 140, Pipliyahana, Indore – 452016",
+    "instagramUrl": "https://www.instagram.com/24fitnessgymofficial/",
+    "address": "3, Sampat Vihar, Scheme No. 140, Behind Zodiac Mall, Pipliyahana, Indore – 452016",
     "city": "Indore, MP",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=24%20Fitness%20Gym%2C%20Sampat%20Vihar%2C%20Scheme%20No.%20140%2C%20Pipliyahana%2C%20Indore",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=24+Fitness+Gym,+Sampat+Vihar,+Scheme+No.+140,+Pipliyahana,+Indore",
     "hours": {
-      "floor": "Open 24/7, 365 Days",
-      "staff": "Mon – Sat: 6:00 AM – 10:00 PM",
-      "summary": "Open 24 Hours / 7 Days a Week"
+      "floor": "Mon – Sat: 6:00 AM – 10:00 PM",
+      "staff": "Sun: 7:00 AM – 1:00 PM",
+      "summary": "Open 7 Days · Pipliyahana, Indore"
     },
-    "offer": "1-Day Free Trial Pass (Zero Commitment)"
+    "offer": "1-Day Free Trial Pass"
   },
   "hero": {
-    "badge": "Exclusive Welcome Offer: Free 1-Day Pass",
-    "titlePrefix": "Train on Your Schedule at",
-    "titleHighlight": "24-Fitness",
-    "description": "Break through your limits in a fully-equipped 24/7 gym. Whether you want to drop body fat, pack on muscle, or stay active, your journey starts with a free, no-commitment workout.",
-    "primaryCta": "Claim Your Free Trial Pass",
-    "secondaryCta": "View Membership Plans",
-    "microCopy": "Takes 30 seconds • No payment details needed • Instant WhatsApp booking",
+    "kicker": "Behind Zodiac Mall · Scheme No. 140, Indore",
+    "titlePrefix": "Train Hard at",
+    "titleHighlight": "24 Fitness",
+    "description": "Heavy free weights, solid racks, commercial machines, and real floor coaching in Pipliyahana.",
+    "primaryCta": "Book Free 1-Day Trial",
+    "secondaryCta": "@24fitnessgymofficial",
+    "microCopy": "",
+    "image": "/src/assets/images/hero_gym_floor_1796987346456.jpg",
+    "imageAlt": "24 Fitness Gym main strength training floor in Pipliyahana, Indore",
     "trustPoints": [
-      "Open 24 Hours / 7 Days",
-      "Free 1-Day Trial Class",
-      "Certified Fitness Coaches",
-      "Top Commercial Equipment"
+      "Unisex Floor",
+      "Heavy Free Weights",
+      "Floor Trainers",
+      "Scheme 140, Indore"
     ],
     "stats": [
-      { "value": 24, "suffix": "/7", "label": "Gym Access" },
-      { "value": 500, "suffix": "+", "label": "Active Members" },
-      { "value": 4.9, "decimals": 1, "suffix": "★", "label": "Member Rating" },
-      { "value": 100, "suffix": "%", "label": "Free Trial Visit" }
+      { "value": 7, "suffix": " Days", "label": "Open Weekly" },
+      { "value": 500, "suffix": "+", "label": "Indore Members" },
+      { "value": 4.5, "decimals": 1, "suffix": "★", "label": "Google & Justdial" },
+      { "value": 1, "suffix": " Day", "label": "Free Trial" }
     ]
   },
   "about": {
-    "tag": "Why 24-Fitness",
-    "title": "Built for Real Workouts. No Fluff.",
-    "subtitle": "We provide everything you need to reach peak fitness without gimmicks or rigid hour limits.",
+    "tag": "The Gym",
+    "title": "Real Iron. Zero Fluff.",
+    "subtitle": "Built for serious lifting and everyday consistency at Sampat Vihar.",
+    "zones": [
+      {
+        "id": "strength-floor",
+        "index": "01",
+        "title": "Free Weights & Strength Floor",
+        "subtitle": "Squat racks · Dumbbells up to 50 kg · Machines",
+        "desc": "Olympic barbells, benches, heavy racks, and smooth cable stations.",
+        "image": "/src/assets/images/strength_weights_zone_1796987348412.jpg",
+        "imageAlt": "Heavy Olympic barbell and dumbbell zone at 24 Fitness Gym",
+        "featured": true
+      },
+      {
+        "id": "functional-studio",
+        "index": "02",
+        "title": "Functional & Core Floor",
+        "subtitle": "Turf lane · Kettlebells · Heavy bags",
+        "desc": "Open space for circuits, conditioning, and core work.",
+        "image": "/src/assets/images/functional_training_studio_1796987348186.jpg",
+        "imageAlt": "Functional turf lane, kettlebells, and heavy bags at 24 Fitness",
+        "featured": false
+      }
+    ],
     "benefits": [
       {
-        "id": "247-access",
-        "title": "Open 24 Hours, 7 Days a Week",
-        "desc": "Never worry about gym timings again. Early morning cardio or late midnight lifting — your biometric pass lets you workout anytime."
+        "id": "unisex",
+        "index": "01",
+        "title": "Unisex & Respectful Crowd",
+        "desc": "Clean, disciplined floor for beginners and serious lifters."
       },
       {
-        "id": "equipment",
-        "title": "Commercial Heavy Equipment",
-        "desc": "Heavy-duty power cages, Olympic barbells, complete dumbbell pairs up to 50kg, and ergonomic cable selectorized machines."
+        "id": "trainers",
+        "index": "02",
+        "title": "Active Floor Trainers",
+        "desc": "Form checks and spotting included without pushy upsells."
       },
       {
-        "id": "coaching",
-        "title": "Certified Floor Trainers",
-        "desc": "Floor trainers are on deck to correct posture, demonstrate proper form, and prevent injury — without upfront personal training pressure."
-      },
-      {
-        "id": "classes",
-        "title": "High-Energy Group Classes",
-        "desc": "Join HIIT, Functional Cardio, Strength Circuits, and Core blast sessions designed to burn fat and build stamina."
-      },
-      {
-        "id": "hygiene",
-        "title": "Clean & Well-Maintained",
-        "desc": "Strict hygiene protocols, sanitized equipment, high-volume air conditioning, and clean locker and shower rooms."
-      },
-      {
-        "id": "community",
-        "title": "Friendly, Zero-Ego Community",
-        "desc": "Whether it is your very first workout or your 500th, you will find supportive members and coaches ready to spot you."
+        "id": "location",
+        "index": "03",
+        "title": "Behind Zodiac Mall",
+        "desc": "Easy access from Pipliyahana Square & Scheme 140."
       }
     ],
     "ctaBox": {
-      "title": "Want to try the machines before deciding?",
-      "subtitle": "Walk in today with a 1-day complimentary guest pass.",
-      "buttonText": "Book Free Trial Pass"
+      "title": "Try the gym before joining.",
+      "subtitle": "Walk in with a free 1-day pass.",
+      "buttonText": "Claim Free Pass"
     }
   },
   "classes": {
-    "tag": "Group Workouts",
-    "title": "Trainer-Led Class Sessions",
-    "subtitle": "Every membership includes access to open gym floor and scheduled classes. Join any session.",
-    "categories": ["All", "Strength", "Cardio & HIIT", "Flexibility"],
+    "tag": "Training",
+    "title": "What You Train Here",
+    "subtitle": "Full open floor access plus guided sessions.",
+    "categories": ["All", "Strength", "Conditioning", "Coaching"],
     "items": [
       {
-        "title": "HIIT Fat Burner",
-        "desc": "Fast-paced circuit intervals combining kettlebells, sprints, and bodyweight movements for high calorie burn.",
+        "title": "Strength & Heavy Lifting",
+        "desc": "Squats, deadlifts, and presses on full Olympic racks.",
         "level": "All Levels",
-        "duration": "45 min",
-        "intensity": "High",
-        "category": "Cardio & HIIT"
+        "duration": "60 min",
+        "intensity": "Heavy",
+        "category": "Strength"
       },
       {
-        "title": "Power & Hypertrophy",
-        "desc": "Structured barbell & dumbbell lifting targeting major muscle groups for size, strength, and bone density.",
-        "level": "Intermediate+",
+        "title": "Bodybuilding & Hypertrophy",
+        "desc": "Structured muscle splits with dumbbells up to 50 kg and cable stacks.",
+        "level": "All Levels",
         "duration": "60 min",
         "intensity": "High",
         "category": "Strength"
       },
       {
-        "title": "Boxing Conditioning",
-        "desc": "Heavy bag drills, combinations, footwork, and core intervals to build cardiovascular resilience and agility.",
-        "level": "Beginner Friendly",
-        "duration": "50 min",
-        "intensity": "Medium-High",
-        "category": "Cardio & HIIT"
-      },
-      {
-        "title": "Power Spin / RPM",
-        "desc": "High-cadence stationary cycling simulation with climbing intervals and music-driven sprints.",
+        "title": "Fat-Loss Conditioning",
+        "desc": "Kettlebells, turf drills, and strength circuits for lean conditioning.",
         "level": "All Levels",
         "duration": "45 min",
-        "intensity": "Medium-High",
-        "category": "Cardio & HIIT"
-      },
-      {
-        "title": "Core & Mobility Yoga",
-        "desc": "Deep functional stretching and isometric core holds to improve flexibility, posture, and recovery.",
-        "level": "All Levels",
-        "duration": "60 min",
-        "intensity": "Moderate",
-        "category": "Flexibility"
-      },
-      {
-        "title": "Functional Circuit",
-        "desc": "Battle ropes, plyo boxes, sled pushes, and medicine ball slams to prepare your body for everyday athletic demands.",
-        "level": "All Levels",
-        "duration": "50 min",
         "intensity": "High",
-        "category": "Strength"
+        "category": "Conditioning"
+      },
+      {
+        "title": "Personal & Beginner Coaching",
+        "desc": "Form guidance, starter splits, and 1-on-1 training support.",
+        "level": "Custom",
+        "duration": "45–60 min",
+        "intensity": "Tailored",
+        "category": "Coaching"
       }
     ]
   },
   "schedule": {
-    "tag": "Weekly Timetable",
-    "title": "Flexible Class Schedule",
-    "subtitle": "Open gym floor is accessible 24/7. Classes run throughout the week as scheduled below.",
+    "tag": "Timings",
+    "title": "Daily Training Slots",
+    "subtitle": "Pick a slot for your free trial or walk in during open hours.",
     "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
     "timetable": {
       "Mon": [
-        { "time": "06:30 AM", "name": "HIIT Fat Burner", "trainer": "Coach Rohit", "category": "Cardio" },
-        { "time": "08:00 AM", "name": "Core & Mobility Yoga", "trainer": "Coach Ananya", "category": "Yoga" },
-        { "time": "05:30 PM", "name": "Power & Hypertrophy", "trainer": "Coach Vikram", "category": "Strength" },
-        { "time": "07:00 PM", "name": "Functional Circuit", "trainer": "Coach Rohit", "category": "Strength" }
+        { "time": "06:00 AM", "name": "Morning Strength Floor", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "05:30 PM", "name": "Evening Lifting & Hypertrophy", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "07:30 PM", "name": "Fat-Loss & Core Circuit", "trainer": "Guided Batch", "category": "Conditioning" }
       ],
       "Tue": [
-        { "time": "06:30 AM", "name": "Power Spin / RPM", "trainer": "Coach Sneha", "category": "Cardio" },
-        { "time": "08:00 AM", "name": "Power & Hypertrophy", "trainer": "Coach Vikram", "category": "Strength" },
-        { "time": "05:30 PM", "name": "Boxing Conditioning", "trainer": "Coach Karan", "category": "Boxing" },
-        { "time": "07:00 PM", "name": "HIIT Fat Burner", "trainer": "Coach Rohit", "category": "Cardio" }
+        { "time": "06:00 AM", "name": "Morning Strength Floor", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "08:00 AM", "name": "Beginner Form & Setup", "trainer": "Floor Coach", "category": "Coaching" },
+        { "time": "06:00 PM", "name": "Evening Heavy Lifting", "trainer": "Floor Trainers", "category": "Strength" }
       ],
       "Wed": [
-        { "time": "06:30 AM", "name": "HIIT Fat Burner", "trainer": "Coach Rohit", "category": "Cardio" },
-        { "time": "08:00 AM", "name": "Core & Mobility Yoga", "trainer": "Coach Ananya", "category": "Yoga" },
-        { "time": "05:30 PM", "name": "Power & Hypertrophy", "trainer": "Coach Vikram", "category": "Strength" },
-        { "time": "07:00 PM", "name": "Power Spin / RPM", "trainer": "Coach Sneha", "category": "Cardio" }
+        { "time": "06:00 AM", "name": "Morning Strength Floor", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "05:30 PM", "name": "Evening Lifting & Hypertrophy", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "07:30 PM", "name": "Turf & Heavy Bag Circuit", "trainer": "Guided Batch", "category": "Conditioning" }
       ],
       "Thu": [
-        { "time": "06:30 AM", "name": "Functional Circuit", "trainer": "Coach Rohit", "category": "Strength" },
-        { "time": "08:00 AM", "name": "Power Spin / RPM", "trainer": "Coach Sneha", "category": "Cardio" },
-        { "time": "05:30 PM", "name": "Boxing Conditioning", "trainer": "Coach Karan", "category": "Boxing" },
-        { "time": "07:00 PM", "name": "Core & Mobility Yoga", "trainer": "Coach Ananya", "category": "Yoga" }
+        { "time": "06:00 AM", "name": "Morning Strength Floor", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "08:00 AM", "name": "Beginner Form & Setup", "trainer": "Floor Coach", "category": "Coaching" },
+        { "time": "06:00 PM", "name": "Evening Heavy Lifting", "trainer": "Floor Trainers", "category": "Strength" }
       ],
       "Fri": [
-        { "time": "06:30 AM", "name": "Power & Hypertrophy", "trainer": "Coach Vikram", "category": "Strength" },
-        { "time": "08:00 AM", "name": "HIIT Fat Burner", "trainer": "Coach Rohit", "category": "Cardio" },
-        { "time": "05:30 PM", "name": "Functional Circuit", "trainer": "Coach Rohit", "category": "Strength" },
-        { "time": "07:00 PM", "name": "Boxing Conditioning", "trainer": "Coach Karan", "category": "Boxing" }
+        { "time": "06:00 AM", "name": "Morning Strength Floor", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "05:30 PM", "name": "Evening Lifting & Hypertrophy", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "07:30 PM", "name": "Fat-Loss & Core Circuit", "trainer": "Guided Batch", "category": "Conditioning" }
       ],
       "Sat": [
-        { "time": "08:00 AM", "name": "Weekend Warrior BootCamp", "trainer": "Coach Vikram", "category": "Cardio" },
-        { "time": "10:00 AM", "name": "Power Spin / RPM", "trainer": "Coach Sneha", "category": "Cardio" },
-        { "time": "05:00 PM", "name": "Open Sparring & Core", "trainer": "Coach Karan", "category": "Boxing" }
+        { "time": "06:30 AM", "name": "Saturday Open Lifting", "trainer": "Floor Trainers", "category": "Strength" },
+        { "time": "09:00 AM", "name": "Full-Body Conditioning", "trainer": "Guided Batch", "category": "Conditioning" },
+        { "time": "05:30 PM", "name": "Evening Open Floor", "trainer": "Floor Trainers", "category": "Strength" }
       ],
       "Sun": [
-        { "time": "08:30 AM", "name": "Restorative Stretch & Mobility", "trainer": "Coach Ananya", "category": "Yoga" },
-        { "time": "10:30 AM", "name": "Heavy Lifting Open Gym", "trainer": "Floor Coach", "category": "Strength" }
+        { "time": "07:30 AM", "name": "Sunday Open Gym", "trainer": "Floor Coach", "category": "Strength" },
+        { "time": "10:00 AM", "name": "Core & Catch-Up Lifting", "trainer": "Floor Coach", "category": "Conditioning" }
       ]
     },
-    "floorNote": "Prefer solo workouts? The main gym floor, free weights, and cardio deck are open 24 hours with uninterrupted access."
+    "floorNote": "Open gym floor runs 6:00 AM – 10:00 PM (Mon–Sat) and 7:00 AM – 1:00 PM (Sun)."
   },
   "pricing": {
-    "tag": "Simple & Transparent",
-    "title": "Membership Plans That Fit Your Routine",
-    "subtitle": "No hidden admission fees. Start with a 1-day free trial, then pick the plan that suits you.",
+    "tag": "Membership",
+    "title": "Simple Plans. Pay At The Desk.",
+    "subtitle": "Try 1 day free first. No online payment needed.",
     "plans": [
       {
-        "name": "1-Month Standard",
+        "name": "1-Month Plan",
         "price": "₹1,499",
         "period": "/ month",
-        "tagline": "Ideal for getting started with zero long-term commitment.",
+        "tagline": "No lock-in.",
         "popular": false,
         "features": [
-          "24/7 Access to Gym Floor",
-          "Free Weights & Cardio Deck",
-          "Locker & Shower Facility",
-          "Initial Trainer Assessment",
-          "No Registration Fee"
+          "Full gym floor & free weights",
+          "Commercial machines & racks",
+          "Floor trainer support",
+          "Lockers & drinking water"
         ]
       },
       {
-        "name": "3-Month Popular",
+        "name": "3-Month Plan",
         "price": "₹3,799",
         "period": "/ 3 months",
-        "tagline": "Best for building consistent workout habits and fat loss.",
+        "tagline": "Best for consistent progress.",
         "popular": true,
         "features": [
-          "24/7 Unlimited Access",
-          "All Strength & Cardio Equipment",
-          "Access to All Group Classes",
-          "Locker, Shower & Steam",
-          "Monthly Body Composition Scan",
-          "Complimentary Diet Consultation"
+          "Unlimited floor & weights",
+          "All guided conditioning batches",
+          "Workout split & form guidance",
+          "No registration fee"
         ]
       },
       {
-        "name": "12-Month VIP Annual",
+        "name": "12-Month Plan",
         "price": "₹11,999",
         "period": "/ year",
-        "tagline": "Maximum savings for dedicated fitness enthusiasts (₹999/mo).",
+        "tagline": "₹999/month effective.",
         "popular": false,
         "features": [
-          "24/7 Year-Round VIP Access",
-          "All Equipment & Unlimited Classes",
-          "2 Free Guest Passes Every Month",
-          "Locker, Shower & Steam",
-          "Personal Workout & Diet Blueprint",
-          "Freeze Membership for up to 30 Days"
+          "Full year unlimited access",
+          "All guided conditioning batches",
+          "2 friend guest passes / month",
+          "Up to 30 days travel freeze"
         ]
       }
     ],
-    "guarantee": "Zero Pressure Policy: Payment is collected in-person at the gym front desk. Try the facility on a 1-day free guest pass first."
+    "guarantee": "Pay in person at the front desk only after your free trial."
   },
   "socialProof": {
-    "tag": "Real Member Stories",
-    "title": "Loved by Serious Lifters & Beginners Alike",
-    "ratingValue": "4.9",
-    "reviewCount": "180+ member reviews",
-    "instagramTitle": "Join 240+ Members in Our Fitness Community",
-    "instagramDesc": "Follow daily workout clips, member transformations, and motivation.",
+    "tag": "Reviews",
+    "title": "On Instagram",
+    "ratingValue": "4.5",
+    "reviewCount": "180+ reviews",
+    "instagramTitle": "@24fitnessgymofficial",
+    "instagramDesc": "Daily floor clips, member lifts, and gym updates from Pipliyahana.",
+    "instagramHighlights": [
+      {
+        "id": "ig-1",
+        "caption": "Morning strength squad.",
+        "category": "Community",
+        "image": "/src/assets/images/gym_community_training_1796987348227.jpg",
+        "imageAlt": "24 Fitness Indore members spotting a barbell bench press"
+      },
+      {
+        "id": "ig-2",
+        "caption": "Heavy iron & lifting platforms.",
+        "category": "Free Weights",
+        "image": "/src/assets/images/strength_weights_zone_1796987348412.jpg",
+        "imageAlt": "Loaded Olympic barbell on lifting platform at 24 Fitness"
+      },
+      {
+        "id": "ig-3",
+        "caption": "Turf & heavy bag conditioning.",
+        "category": "Functional",
+        "image": "/src/assets/images/functional_training_studio_1796987348186.jpg",
+        "imageAlt": "Turf lane and heavy bags at 24 Fitness"
+      },
+      {
+        "id": "ig-4",
+        "caption": "Scheme No. 140 main floor.",
+        "category": "The Floor",
+        "image": "/src/assets/images/hero_gym_floor_1796987346456.jpg",
+        "imageAlt": "24 Fitness main weight lifting floor"
+      }
+    ],
     "testimonials": [
       {
         "name": "Vikram Singh",
-        "achievement": "Lost 12 kg in 4 months",
+        "role": "Scheme No. 140",
+        "achievement": "Lost 12 kg",
         "rating": 5,
-        "quote": "The 24/7 access is a game changer for my night shift schedule. The trainers actually guide your form instead of pushing unnecessary personal training packages.",
-        "tag": "Strength & Conditioning"
+        "quote": "Trainers actually correct your squat and deadlift form instead of pushing extra packages.",
+        "tag": "Strength"
       },
       {
         "name": "Pooja Mehta",
-        "achievement": "Regular for 1.5 years",
+        "role": "Pipliyahana",
+        "achievement": "1.5 yrs member",
         "rating": 5,
-        "quote": "Best equipment in the area. Very clean environment, great ventilation, and the crowd is respectful. Started with the 1-day free trial and never left.",
-        "tag": "Fat Loss & HIIT"
+        "quote": "Clean floor, solid equipment, and a respectful unisex crowd right behind Zodiac Mall.",
+        "tag": "Conditioning"
       },
       {
         "name": "Aman Verma",
-        "achievement": "Gained 7 kg lean muscle",
+        "role": "Bhicholi Mardana",
+        "achievement": "+7 kg lean mass",
         "rating": 5,
-        "quote": "Top-notch heavy dumbbells and squat racks. If you are serious about lifting or bodybuilding, this is the only gym worth your time here.",
-        "tag": "Hypertrophy & Powerlifting"
+        "quote": "Heavy dumbbells, solid racks, and zero nonsense. Best local place to lift seriously.",
+        "tag": "Lifting"
       }
     ]
   },
   "footer": {
-    "copyrightName": "24 Fitness Gym & Health Center",
-    "madeIn": "Indore"
+    "copyrightName": "24 Fitness Gym",
+    "madeIn": "Pipliyahana, Indore"
   }
 }
